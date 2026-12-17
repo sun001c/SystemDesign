@@ -1,5 +1,6 @@
 # SystemDesign Resources
 
+- [System Design Example Index](System-Design-Examples/Meta/README.md)
 - [System Design Interview Guide](https://www.aced.io/courses/system-design-interviews)
 - [System Design GitHub Repository](https://github.com/karanpratapsingh/system-design)
 - [LinkedIn Post on System Design](https://www.linkedin.com/posts/riti-nema-707b1719b_systemdesign-softwaredesign-softwareengineering-activity-7124281094304055296-H6hU/?utm_source=share&utm_medium=member_android)
